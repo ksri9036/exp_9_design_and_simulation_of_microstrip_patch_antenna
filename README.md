@@ -1,5 +1,3 @@
-# exp_9_design_and_simulation_of_microstrip_patch_antenna
-Design and Simulation of a Microstrip Patch Antenna using using Ansys HFSS
 
 # Experiment 9 — Design and Simulation of a Microstrip Patch Antenna Using Ansys HFSS
 
@@ -119,25 +117,15 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 ---
 
 ## Observations
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/2c294929-550b-4881-a542-4b4d3a258114" />
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/57ffd15d-c433-452d-9677-83452d9d522f" />
 
-*(Include your own table / plots relevant to the experiment.)*
 
 
 
 ### Graphs
 
-
-* S11 vs frequency
-*(Include your own graph)*
-
-* VSWR vs frequency
-*(Include your own graph)*
-
-* 2-D E-plane and H-plane radiation patterns
-*(Include your own graph)*
-
-
----
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/9e6f872e-9cc6-48f5-94c2-cf06dd7f0c71" />
 
 ## Precautions
 
@@ -149,16 +137,15 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 ## Result
 
-Resonant Frequency = GHz  
+Resonant Frequency = 2.4GHz  
 
-Return loss = dB
+Return loss =-25 dB
 
-VSWR = 
+VSWR = 1.12
 
-Gain = 
+Gain = 6.5DBI
 
 
 ## Conclusion
 
-A rectangular microstrip patch antenna was designed and simulated at ______ GHz using Ansys HFSS.
-
+A rectangular microstrip patch antenna was designed and simulated at _2.4_____ GHz using Ansys HFSS.
